@@ -50,7 +50,7 @@ function Returnpercentage({data}){
                     { data ? (
                         <span className={`badge py-2 px-4 rounded fs-6 ${isReturned ? "bg-success" : "bg-danger"}`}>{isReturned ? "Returned" : "Not Returned"}</span>
                     ) : (
-                        <span className="badge fs-6 bg-secondary">Awaiting Prediction</span>
+                        <span className="badge fs-6 bg-secondary py-2 px-3 mt-2">Awaiting Prediction</span>
                     )}
                 </div>
             </div>
